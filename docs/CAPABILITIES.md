@@ -42,7 +42,7 @@ The phone side is either the **Android app** (always on; it drives the phone thr
 - **Long press**: a swipe with the same start and end point and `ms` of 500 or more.
 - **Multi-touch** (`/gesture`): up to 10 fingers at once, each along its own path of points, all over the same duration: pinch to zoom, rotate, two-finger swipes.
 - Taps on the on-screen keyboard, password fields included.
-- With [ScreenLock](https://github.com/ThomasWCode/ScreenLock) locked (the owner's fingers blocked), touch still works:
+- With [ScreenLock](https://github.com/werkeln/ScreenLock) locked (the owner's fingers blocked), touch still works:
   - One finger in a straight line (`/tap`, `/swipe`, a one-finger `/gesture` of one or two points) goes through the shell bridge as `input swipe` when the bridge answers. That passes the lock without pausing it, so a finger on the screen (in a pocket, say) neither gets through nor cancels it.
   - Anything else, or with the bridge unreachable, is an accessibility gesture with the lock paused for its own time, so a new touch can get through during it.
   - The reply's `via` says which: `shell` or `gesture`.
